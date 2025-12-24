@@ -1,0 +1,46 @@
+:root { --pink-main: #ff4d94; --pink-dark: #ad1457; }
+body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; background: radial-gradient(circle at top, #fff0f5, #ffb6c1); overflow: hidden; text-align: center; height: 100vh; }
+.screen { display: none; height: 100vh; width: 100%; justify-content: center; align-items: center; flex-direction: column; position: absolute; transition: opacity 0.5s ease; }
+.screen.active { display: flex; animation: fadeIn 0.5s ease; }
+
+/* Icon và Text trang đầu */
+.main-gift { font-size: 160px; cursor: pointer; animation: wobble 2s infinite; }
+.sparkle-huge { font-size: 90px; filter: drop-shadow(0 0 15px gold); animation: pulse 1.5s infinite; }
+.text-glow { color: var(--pink-dark); text-shadow: 0 0 12px white; font-size: 32px; font-weight: bold; }
+
+/* SỬA LỖI ICON NHỎ: Tăng kích thước icon trang 2 & 3 */
+.icon-main { font-size: 180px; margin-bottom: 20px; } /* Icon Trái tim to hơn */
+.santa-bounce { font-size: 150px; animation: bounce 1s infinite; margin-bottom: 10px; } /* Cây thông to hơn */
+
+/* Lật thẻ */
+.instruction-big { font-size: 36px; font-weight: bold; color: var(--pink-dark); margin-bottom: 40px; }
+.cards-horizontal { display: flex; gap: 12px; justify-content: center; perspective: 1000px; flex-wrap: wrap; width: 95%; }
+.card { width: 115px; height: 160px; }
+.inner { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: 0.8s; }
+.card.flipped .inner { transform: rotateY(180deg); }
+.front { background: var(--pink-main); font-size: 50px; color: white; border-radius: 15px; border: 3px solid white; display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; backface-visibility: hidden; }
+.back { background: white; color: var(--pink-main); transform: rotateY(180deg); font-weight: bold; font-size: 22px; border: 3px solid var(--pink-main); border-radius: 15px; display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; backface-visibility: hidden; }
+
+/* Khung ảnh */
+.frame { width: 300px; height: 400px; background: white; padding: 15px; padding-bottom: 70px; box-shadow: 0 15px 40px rgba(0,0,0,0.2); transform: rotate(-3deg); border-radius: 5px; }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
+.photo-text { color: var(--pink-dark); font-size: 30px; margin: 25px 0; font-style: italic; font-weight: bold; }
+
+/* Thư tâm sự */
+.message { background: white; padding: 35px; border-radius: 35px; box-shadow: 0 15px 50px rgba(0,0,0,0.15); width: 88%; max-height: 85vh; display: flex; flex-direction: column; }
+.final-title { color: var(--pink-dark); font-size: 36px; margin-bottom: 20px; font-weight: 800; }
+.final-text-scroll { overflow-y: auto; text-align: left; line-height: 1.8; font-size: 19px; color: #333; padding-right: 15px; }
+.final-text-scroll p { margin-bottom: 20px; }
+.final-text-scroll::-webkit-scrollbar { width: 6px; }
+.final-text-scroll::-webkit-scrollbar-thumb { background: var(--pink-main); border-radius: 10px; }
+
+/* Nút bấm */
+.btn-start, .btn-highlight { background: var(--pink-main); color: white; border: none; padding: 18px 50px; border-radius: 60px; cursor: pointer; font-weight: bold; font-size: 20px; margin-top: 25px; box-shadow: 0 8px 20px rgba(255, 77, 148, 0.4); }
+
+/* Tuyết rơi */
+.snow span { position: absolute; top: -10%; color: white; animation: fall linear infinite; pointer-events: none; }
+@keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+@keyframes wobble { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1) rotate(5deg); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }

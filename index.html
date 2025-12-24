@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giáng Sinh Tặng Tuệ 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lights" id="lightContainer"></div>
+    <div class="snow" id="snowContainer"></div>
+
+    <div class="screen active" id="coverScreen">
+        <div class="sparkle-huge">✨⭐✨</div>
+        <div class="main-gift" onclick="goNext('coverScreen', 'welcomeScreen')">🎁</div>
+        <h2 class="text-glow">Đạt có quà cho Tuệ nè!!</h2>
+        <p class="hint">(Bấm vào hộp quà nhé Tuệ)</p>
+    </div>
+
+    <div class="screen" id="welcomeScreen">
+        <div class="icon-main pulse">💖</div>
+        <h1 class="slide-up">Tui rất quý Tuệ đó</h1>
+        <button class="btn-start" onclick="goNext('welcomeScreen', 'tapScreen')">Bấm vào đây nè! ✨</button>
+    </div>
+
+    <div class="screen" id="tapScreen">
+        <div class="tap-content" onclick="goNext('tapScreen', 'cardScreen')">
+            <div class="santa-bounce">🎄</div>
+            <h1>Giáng sinh này Đạt có món quà nhỏ cho Tuệ</h1>
+            <div class="btn-highlight">Mở ra xem đi</div>
+        </div>
+    </div>
+
+    <div class="screen" id="cardScreen">
+        <p class="instruction-big">Tuệ lật hết các ô này nha ❤️</p>
+        <div class="cards-horizontal">
+            <div class="card" onclick="flipCard(this)"><div class="inner"><div class="front">🎀</div><div class="back">Tuệ</div></div></div>
+            <div class="card" onclick="flipCard(this)"><div class="inner"><div class="front">🎀</div><div class="back">là</div></div></div>
+            <div class="card" onclick="flipCard(this)"><div class="inner"><div class="front">🎀</div><div class="back">món</div></div></div>
+            <div class="card" onclick="flipCard(this)"><div class="inner"><div class="front">🎀</div><div class="back">quà</div></div></div>
+            <div class="card" onclick="flipCard(this)"><div class="inner"><div class="front">🎀</div><div class="back">tuyệt nhất!</div></div></div>
+        </div>
+    </div>
+
+    <div class="screen" id="photoScreen">
+        <div class="photo-box">
+            <div class="frame">
+                <img src="anh-tue.jpg" alt="Xinh đẹp" id="tuePhoto">
+            </div>
+            <h2 class="photo-text">ak ck cụa ek nèk ✨</h2>
+            <button class="btn-start" onclick="goNext('photoScreen', 'messageScreen')">Tiếp tục ❤️</button>
+        </div>
+    </div>
+
+    <div class="screen" id="messageScreen">
+        <div class="message fade-in-box">
+            <h2 class="final-title">Gửi Tuệ... 🎄</h2>
+            <div class="final-text-scroll">
+                <p>Tui cảm ơn Tuệ vì đã luôn ở bên làm bạn với tui, lắng nghe, an ủi và tâm sự cùng tui mỗi khi tui gặp chuyện không vui. Tui thật sự rất quý ông, ông biết không?</p>
+                <p>Dù có những lúc ông làm tui buồn và tui cũng có lúc như vậy, nhưng tui không hề để bụng; một phần vì tui trân trọng tình cảm này, phần còn lại là vì… <strong>bụng tui to lắm rồi, không muốn nó to thêm nữa =))))))).</strong></p>
+                <p>Tui biết mỗi người đều có lúc mệt mỏi, cáu gắt hay vô tình làm tổn thương nhau, nhưng điều khiến tui quý ông hơn cả là sau tất cả, ông vẫn ở đó, vẫn nói chuyện với tui, vẫn quan tâm theo cách của riêng ông. Với tui, chỉ cần như vậy thôi cũng đã rất đáng trân trọng rồi.</p>
+                <p>Mong là sau này, dù có chuyện gì xảy ra, tụi mình vẫn có thể nói chuyện thẳng thắn với nhau, hiểu cho nhau nhiều hơn và giữ được sự chân thành này.</p>
+                <p>Nhân dịp Giáng Sinh, tui chúc ông luôn bình an, nhiều sức khỏe, bớt lo nghĩ và có thật nhiều khoảnh khắc vui vẻ; mong mùa Noel này sẽ mang đến cho ông những điều ấm áp, nhẹ nhàng và những nụ cười thật lòng. Cảm ơn ông vì đã là một phần ý nghĩa trong khoảng thời gian này của tui, chúc ông một mùa Giáng Sinh an lành và ấm áp nha 🎄😊</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
